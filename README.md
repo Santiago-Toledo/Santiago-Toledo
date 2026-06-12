@@ -1,6 +1,6 @@
 <h1 align="center"><b> ¡Hola! , Soy Santiago Ezequiel Toledo </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <p>
-  🎓 Estudiante de tercer año de Ingeniería en Informática, interesado en el desarrollo de software, back-end e inteligencia artificial.
+  🎓 Estudiante de tercer año de Ingeniería en Informática, interesado en el desarrollo de software e inteligencia artificial.
 </p>
 
 <p>
